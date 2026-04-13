@@ -1,0 +1,73 @@
+module.exports = {
+  darkMode: "class",
+  content: [
+    "../../apps/**/*.{js,ts,jsx,tsx}",
+    "../../packages/ui/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        "tertiary-fixed": "#ffdad7",
+        "surface-tint": "#ffb4a9",
+        "error-container": "#93000a",
+        "primary-fixed-dim": "#ffb4a9",
+        "secondary-fixed": "#ffe088",
+        "on-error-container": "#ffdad6",
+        "tertiary-container": "#ff5352",
+        "secondary-container": "#af8d11",
+        "on-surface": "#e5e2e1",
+        "surface-variant": "#353534",
+        "on-tertiary-container": "#5c0008",
+        "on-primary-fixed": "#410001",
+        "surface-container-lowest": "#0e0e0e",
+        "on-tertiary-fixed-variant": "#930014",
+        "secondary-fixed-dim": "#e9c349",
+        "primary-fixed": "#ffdad5",
+        "on-secondary-container": "#342800",
+        "surface-container-low": "#1c1b1b",
+        "on-secondary": "#3c2f00",
+        "on-secondary-fixed-variant": "#574500",
+        "on-primary-container": "#5c0002",
+        "surface-bright": "#3a3939",
+        "outline-variant": "#5f3e3a",
+        "secondary": "#e9c349",
+        "primary-container": "#ff5545",
+        "on-surface-variant": "#eabcb5",
+        "on-error": "#690005",
+        "tertiary-fixed-dim": "#ffb3ae",
+        "primary": "#ffb4a9",
+        "tertiary": "#ffb3ae",
+        "surface-container-high": "#2a2a2a",
+        "inverse-on-surface": "#313030",
+        "outline": "#b08781",
+        "on-primary-fixed-variant": "#930005",
+        "on-secondary-fixed": "#241a00",
+        "inverse-primary": "#c00009",
+        "on-background": "#e5e2e1",
+        "background": "#131313",
+        "error": "#ffb4ab",
+        "on-primary": "#690002",
+        "surface-container-highest": "#353534",
+        "surface": "#131313",
+        "inverse-surface": "#e5e2e1",
+        "on-tertiary-fixed": "#410004",
+        "on-tertiary": "#68000b",
+        "surface-container": "#201f1f",
+        "surface-dim": "#131313"
+      },
+      borderRadius: {
+        "DEFAULT": "1rem",
+        "lg": "2rem",
+        "xl": "3rem",
+        "full": "9999px"
+      },
+      fontFamily: {
+        headline: ["Space Grotesk", "sans-serif"],
+        body: ["Manrope", "sans-serif"],
+        label: ["Manrope", "sans-serif"]
+      }
+    },
+  },
+  plugins: [],
+};
+
