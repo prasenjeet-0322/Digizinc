@@ -8,6 +8,10 @@ const port = process.env.PORT || 5006;
 app.use(cors());
 app.use(express.json());
 
+app.get('/', (req, res) => {
+  res.send('<h1>Digizinc API is running!</h1><p>Visit <a href="/api/health">/api/health</a> for status.</p>');
+});
+
 app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', message: GREETING });
 });
