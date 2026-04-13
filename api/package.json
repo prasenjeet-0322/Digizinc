@@ -1,5 +1,5 @@
 {
-  "name": "@digizinc/api",
+  "name": "digizinc-api",
   "version": "0.0.0",
   "private": true,
   "scripts": {
