@@ -12,6 +12,11 @@ app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', message: GREETING });
 });
 
-app.listen(port, () => {
-  console.log(`API server running at http://localhost:${port}`);
-});
+// For local development
+if (process.env.NODE_ENV !== 'production') {
+  app.listen(port, () => {
+    console.log(`API server running at http://localhost:${port}`);
+  });
+}
+
+export default app;
