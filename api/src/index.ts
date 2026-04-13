@@ -1,6 +1,6 @@
 import express from 'express';
 import cors from 'cors';
-import { GREETING } from '@digizinc/common';
+import { GREETING } from './common';
 
 const app = express();
 const port = process.env.PORT || 5006;
